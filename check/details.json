@@ -12,13 +12,13 @@
     "sources": [
       "next"
     ],
-    "playerBlocked": "Sign in to confirm you’re not a bot"
+    "playerBlocked": "no player data"
   },
   {
     "id": "bdq1AKfS4ME",
     "title": "Mauk Tenieb - Violet",
     "published": "2026-08-05",
-    "views": 58,
+    "views": 59,
     "likes": "3",
     "description": 2906,
     "chapters": 0,
@@ -27,25 +27,21 @@
     "sources": [
       "next"
     ],
-    "playerBlocked": "Sign in to confirm you’re not a bot"
+    "playerBlocked": "no player data"
   },
   {
     "id": "jgLJfLUmfR4",
     "title": "C7H5N3O6 - By all means",
-    "published": "2026-05-21T13:48:18-07:00",
+    "published": "2026-05-21",
     "views": 22,
     "likes": null,
     "description": 3064,
     "chapters": 0,
     "chaptersFrom": null,
     "hashtags": [],
-    "tags": 0,
-    "category": "Music",
-    "audio": [],
-    "subtitles": [],
     "sources": [
-      "next",
-      "player"
-    ]
+      "next"
+    ],
+    "playerBlocked": "no player data"
   }
 ]
