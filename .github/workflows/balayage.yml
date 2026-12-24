@@ -1,0 +1,45 @@
+name: balayage
+on:
+  workflow_dispatch:
+  push:
+    paths: [.github/workflows/balayage.yml]
+permissions:
+  contents: write
+jobs:
+  balayage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          T: ${{ github.token }}
+        run: |
+          mkdir -p releve
+          cat > /tmp/b.mjs <<'E'
+          import{writeFileSync as W}from'node:fs';
+          const Z=ms=>new Promise(k=>setTimeout(k,ms)),R={jour:new Date().toISOString().slice(0,10),etat:{}},Q='Mauk Tenieb',q=encodeURIComponent(`"${Q}"`),H={'User-Agent':'KorhogoReleve/3.0 (https://github.com/MaukTenieb)'};
+          async function g(n,u,h={}){for(let i=0;i<3;i++)try{const r=await fetch(u,{headers:{...H,...h},signal:AbortSignal.timeout(40000)}),t=await r.text();R.etat[n]=r.status;if(r.ok)return t;if(r.status<429)return'';await Z(4000*(i+1))}catch(e){R.etat[n]=String(e.message||e)}return''}
+          const j=async(n,u,f,h)=>{const t=await g(n,u,h);try{R[n]=t?f(JSON.parse(t)):null}catch(e){R.etat[n]='illisible'}},wd='https://www.wikidata.org/w/api.php?format=json&action=';
+          let E;await j('wikidata',wd+'wbgetentities&ids=Q141544315',x=>(E=Object.values(x.entities)[0],{noms:E.labels,descriptions:E.descriptions,alias:E.aliases,liens:E.sitelinks}));
+          if(E){const v=[];for(const[p,a]of Object.entries(E.claims||{}))for(const c of a){const d=c.mainsnak.datavalue?.value;v.push([p,d?.id||d?.time||d?.text||d])}
+          const I=[...new Set(v.flat().filter(x=>/^[PQ]\d+$/.test(x)))],N={};for(let i=0;i<I.length;i+=50){const t=await g('noms',wd+'wbgetentities&props=labels&languages=fr|en&ids='+I.slice(i,i+50).join('|'));if(t)for(const[k,x]of Object.entries(JSON.parse(t).entities))N[k]=(x.labels?.fr||x.labels?.en)?.value}
+          R.wikidata.faits=v.map(([p,d])=>[N[p]||p,N[d]||d,p])}
+          for(const s of[Q,'Korhogo Fauna','Tsimtsum Rec'])await j('wd '+s,wd+'query&list=search&srsearch='+encodeURIComponent(s),x=>x.query.search.map(y=>[y.title,y.snippet]));
+          await j('orcid','https://pub.orcid.org/v3.0/0009-0007-9096-8267/record',x=>x,{Accept:'application/json'});
+          await j('listenbrainz','https://api.listenbrainz.org/1/popularity/top-recordings-for-artist/701a6795-f583-4567-b8f4-0d05f961d63f',x=>x.map(y=>[y.recording_name,y.total_listen_count]));
+          await j('code','https://api.github.com/search/code?per_page=100&q='+q+'+-user:MaukTenieb',x=>x.items.map(y=>y.html_url),{Authorization:'Bearer '+process.env.T});
+          await j('archives','https://archive.org/advancedsearch.php?rows=500&output=json&fl[]=identifier&fl[]=title&fl[]=creator&q='+q,x=>x.response.docs);
+          await j('hn','https://hn.algolia.com/api/v1/search?query='+q,x=>x.hits.map(y=>[y.title,y.url,y.objectID]));
+          await j('bluesky','https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?limit=100&q='+q,x=>x.posts.map(y=>[y.author.handle,y.uri,y.record.text]));
+          await j('commons','https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=0|6&srsearch='+q,x=>x.query.search.map(y=>y.title));
+          await j('wikipedias','https://en.wikipedia.org/w/api.php?format=json&action=query&list=search&srsearch='+q,x=>x.query.search.map(y=>y.title));
+          await j('livres','https://openlibrary.org/search.json?q='+q,x=>x.docs.map(y=>y.title));
+          const cc=[];try{const L=JSON.parse(await g('cc','https://index.commoncrawl.org/collinfo.json')).slice(0,6);for(const c of L)for(const u of['mauktenieb.bandcamp.com/*','korhogo.substack.com/*','mauktenieb.medium.com/*','tsimtsumrec.bandcamp.com/*']){const t=await g('cc '+c.id+u,`${c['cdx-api']}?output=json&url=${u}`);for(const l of t.split('\n'))if(l)cc.push(JSON.parse(l).url);await Z(1500)}}catch{}R.commoncrawl=[...new Set(cc)];
+          const S=(JSON.parse(await g('sites','https://raw.githubusercontent.com/WebBreacher/WhatsMyName/main/wmn-data.json')||'{"sites":[]}').sites).filter(s=>s.valid!==false&&!/nsfw/i.test(s.cat)&&!s.post_body),K=[];let i=0;
+          const T=S.flatMap(s=>['mauktenieb','mauktenieb2','gorbuzsadr','korhogo','tsimtsumrec'].map(u=>[s,u]));
+          await Promise.all(Array.from({length:40},async()=>{while(i<T.length){const[s,u]=T[i++];try{const r=await fetch(s.uri_check.replaceAll('{account}',u),{headers:{...H,...s.headers},signal:AbortSignal.timeout(15000)}),t=await r.text();if(r.status===s.e_code&&t.includes(s.e_string)&&!(s.m_string&&t.includes(s.m_string)))K.push([u,s.name,(s.uri_pretty||s.uri_check).replaceAll('{account}',u),/tenieb|korhogo|tsimtsum/i.test(t.replaceAll(u,''))])}catch{}}}));
+          R.sites_essayes=S.length;R.comptes=K.sort();W('releve/balayage.json',JSON.stringify(R,null,1));console.log(R.etat,S.length,K.length);
+          E
+          node /tmp/b.mjs
+          git config user.name "Mauk Tenieb"; git config user.email "mauktenieb@gmail.com"
+          git add releve; git diff --cached --quiet || { git commit -qm "Balayage du $(date -u +%F)"; git pull -q --rebase; git push -q; }
