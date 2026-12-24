@@ -1,0 +1,45 @@
+# Relevé quotidien de Mauk Tenieb : MusicBrainz, journal Substack, chaîne YouTube. Réessaie ce qui refuse, garde ce qui est acquis.
+name: releve-quotidien
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    paths: [.github/workflows/releve-quotidien.yml]
+permissions:
+  contents: write
+jobs:
+  releve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p releve; rm -f releve/bing.json releve/ddg.json
+          cat > /tmp/r.mjs <<'E'
+          import { writeFileSync as W, readFileSync as F, existsSync as X } from 'node:fs';
+          const S = ms => new Promise(k => setTimeout(k, ms)), G = 'releve/acquis.json', A = X(G) ? JSON.parse(F(G)) : { sorties: {}, journal: {} }, B = {};
+          async function lit(n, u) {
+            for (let i = 0; i < 8; i++) { try { const r = await fetch(u, { headers: { 'User-Agent': 'KorhogoReleve/2.0 (https://github.com/MaukTenieb)', Accept: '*/*' } }); B[n] = r.status; if (r.ok) return await r.text(); if (![429, 500, 502, 503, 504].includes(r.status)) return ''; } catch (e) { B[n] = String(e); } await S(5000 * (i + 1)); }
+            return '';
+          }
+          const M = 'https://musicbrainz.org/ws/2/', ID = '701a6795-f583-4567-b8f4-0d05f961d63f', artistes = { [ID]: 'Mauk Tenieb' };
+          const rel = await lit('mb-liens', `${M}artist/${ID}?inc=artist-rels+url-rels&fmt=json`);
+          if (rel) { const j = JSON.parse(rel); A.liens = j.relations.filter(r => r.url).map(r => [r.type, r.url.resource]); for (const r of j.relations) if (r.artist) artistes[r.artist.id] = r.artist.name; }
+          A.artistes = artistes;
+          for (const id of Object.keys(artistes)) for (let o = 0, n = 1; o < n; o += 100) {
+            await S(1500); const t = await lit(`mb-${artistes[id]}-${o}`, `${M}release-group?artist=${id}&limit=100&offset=${o}&inc=artist-credits&fmt=json`); if (!t) break;
+            const j = JSON.parse(t); n = j['release-group-count']; for (const x of j['release-groups']) A.sorties[x.id] = [x.title, x['first-release-date'], x['primary-type'], x['artist-credit'].map(a => a.name).join(', ')];
+          }
+          for (const [n, u] of [['flux', 'feed'], ['plan', 'sitemap.xml'], ['archive', 'api/v1/archive?sort=new&limit=50']]) {
+            await S(3000); const t = await lit('substack-' + n, 'https://korhogo.substack.com/' + u);
+            if (n === 'archive' && t.startsWith('[')) for (const x of JSON.parse(t)) A.journal[x.canonical_url] = [x.title, x.post_date];
+            for (const m of t.matchAll(/https:\/\/korhogo\.substack\.com\/p\/[\w-]+/g)) A.journal[m[0]] ??= ['', ''];
+            if (n === 'flux') for (const m of t.matchAll(/<item><title><!\[CDATA\[(.*?)\]\]>.*?<link>(.*?)<\/link>.*?<pubDate>(.*?)<\/pubDate>/gs)) A.journal[m[2]] = [m[1], m[3]];
+          }
+          A.bilan = B; W(G, JSON.stringify(A, null, 1)); console.log(B, Object.keys(A.sorties).length, Object.keys(A.journal).length);
+          E
+          node /tmp/r.mjs
+          node cli.mjs @mauktenieb > /tmp/y.json && mv /tmp/y.json releve/youtube.json || true
+          git config user.name "Mauk Tenieb"; git config user.email "mauktenieb@gmail.com"
+          git add -A releve; git diff --cached --quiet || { git commit -qm "Relevé du $(date -u +%F)"; git pull -q --rebase; git push -q; }
