@@ -1,0 +1,43 @@
+{
+ "jour": "2026-12-24",
+ "journal": [
+  {
+   "titre": "MOVEMENT 5",
+   "sous_titre": "23 Ventôse 233 — and so forth",
+   "date": "2026-10-19T22:15:40.859Z",
+   "adresse": "https://korhogo.substack.com/p/movement-5",
+   "acces": "only_paid"
+  },
+  {
+   "titre": "MOVEMENT 4",
+   "sous_titre": "5 Ventôse 233 — and so forth",
+   "date": "2026-10-16T02:13:18.808Z",
+   "adresse": "https://korhogo.substack.com/p/movement-4",
+   "acces": "only_paid"
+  },
+  {
+   "titre": "MOVEMENT 3",
+   "sous_titre": "12 Pluviôse 233 — and so forth",
+   "date": "2026-10-15T20:13:25.567Z",
+   "adresse": "https://korhogo.substack.com/p/movement-3",
+   "acces": "only_paid"
+  },
+  {
+   "titre": "MOVEMENT 2",
+   "sous_titre": "7 Pluviôse 233 — and so forth",
+   "date": "2026-09-23T15:42:34.412Z",
+   "adresse": "https://korhogo.substack.com/p/movement-2",
+   "acces": "only_paid"
+  },
+  {
+   "titre": "Mighty Fauna Sips your Gas!",
+   "sous_titre": "Here is the Korhogo Fauna, bitches — MOVEMENT 1",
+   "date": "2026-09-22T17:21:46.047Z",
+   "adresse": "https://korhogo.substack.com/p/mighty-fauna-sips-your-gas",
+   "acces": "only_paid"
+  }
+ ],
+ "refus": [
+  "Substack : limit=50 refusé (erreur 400), relevé fait sur la page archive et sur la même adresse sans limite"
+ ]
+}
