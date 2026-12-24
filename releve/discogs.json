@@ -1,0 +1,50 @@
+{
+ "discogs-9104440-1": {
+  "url": "https://api.discogs.com/artists/9104440/releases?per_page=100&page=1",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ },
+ "discogs-9104440-2": {
+  "url": "https://api.discogs.com/artists/9104440/releases?per_page=100&page=2",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ },
+ "discogs-13927882-1": {
+  "url": "https://api.discogs.com/artists/13927882/releases?per_page=100&page=1",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ },
+ "discogs-13927882-2": {
+  "url": "https://api.discogs.com/artists/13927882/releases?per_page=100&page=2",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ },
+ "discogs-14398937-1": {
+  "url": "https://api.discogs.com/artists/14398937/releases?per_page=100&page=1",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ },
+ "discogs-14398937-2": {
+  "url": "https://api.discogs.com/artists/14398937/releases?per_page=100&page=2",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ },
+ "discogs-7996677-1": {
+  "url": "https://api.discogs.com/artists/7996677/releases?per_page=100&page=1",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ },
+ "discogs-7996677-2": {
+  "url": "https://api.discogs.com/artists/7996677/releases?per_page=100&page=2",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ },
+ "discogs-14691885-1": {
+  "url": "https://api.discogs.com/artists/14691885/releases?per_page=100&page=1",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ },
+ "discogs-14691885-2": {
+  "url": "https://api.discogs.com/artists/14691885/releases?per_page=100&page=2",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ },
+ "discogs-18507381-1": {
+  "url": "https://api.discogs.com/artists/18507381/releases?per_page=100&page=1",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ },
+ "discogs-18507381-2": {
+  "url": "https://api.discogs.com/artists/18507381/releases?per_page=100&page=2",
+  "corps": "{\"message\":\"You must authenticate to access this resource.\"}"
+ }
+}

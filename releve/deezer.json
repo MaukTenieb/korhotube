@@ -1,0 +1,6 @@
+{
+ "deezer": {
+  "url": "https://api.deezer.com/search/album?limit=100&q=artist%3A%22mauk%20tenieb%22",
+  "corps": "{\"data\":[],\"total\":0}"
+ }
+}
