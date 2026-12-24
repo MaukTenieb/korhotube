@@ -1,0 +1,2008 @@
+{
+ "jour": "2026-12-24",
+ "etat": {
+  "wikidata": 200,
+  "noms": 200,
+  "wd Mauk Tenieb": 200,
+  "wd Korhogo Fauna": 200,
+  "wd Tsimtsum Rec": 200,
+  "orcid": 200,
+  "listenbrainz": 401,
+  "code": 429,
+  "archives": 200,
+  "hn": 200,
+  "bluesky": 200,
+  "commons": 200,
+  "wikipedias": 200,
+  "livres": 200,
+  "cc": 200,
+  "cc CC-MAIN-2026-51mauktenieb.bandcamp.com/*": 504,
+  "cc CC-MAIN-2026-51korhogo.substack.com/*": 404,
+  "cc CC-MAIN-2026-51mauktenieb.medium.com/*": 404,
+  "cc CC-MAIN-2026-51tsimtsumrec.bandcamp.com/*": 504,
+  "cc CC-MAIN-2026-47mauktenieb.bandcamp.com/*": 504,
+  "cc CC-MAIN-2026-47korhogo.substack.com/*": 504,
+  "cc CC-MAIN-2026-47mauktenieb.medium.com/*": 504,
+  "cc CC-MAIN-2026-47tsimtsumrec.bandcamp.com/*": 504,
+  "cc CC-MAIN-2026-43mauktenieb.bandcamp.com/*": 404,
+  "cc CC-MAIN-2026-43korhogo.substack.com/*": 504,
+  "cc CC-MAIN-2026-43mauktenieb.medium.com/*": 504,
+  "cc CC-MAIN-2026-43tsimtsumrec.bandcamp.com/*": 404,
+  "cc CC-MAIN-2026-39mauktenieb.bandcamp.com/*": 504,
+  "cc CC-MAIN-2026-39korhogo.substack.com/*": 504,
+  "cc CC-MAIN-2026-39mauktenieb.medium.com/*": 504,
+  "cc CC-MAIN-2026-39tsimtsumrec.bandcamp.com/*": 504,
+  "cc CC-MAIN-2026-34mauktenieb.bandcamp.com/*": 504,
+  "cc CC-MAIN-2026-34korhogo.substack.com/*": 404,
+  "cc CC-MAIN-2026-34mauktenieb.medium.com/*": 404,
+  "cc CC-MAIN-2026-34tsimtsumrec.bandcamp.com/*": 404,
+  "cc CC-MAIN-2026-30mauktenieb.bandcamp.com/*": 404,
+  "cc CC-MAIN-2026-30korhogo.substack.com/*": 404,
+  "cc CC-MAIN-2026-30mauktenieb.medium.com/*": 504,
+  "cc CC-MAIN-2026-30tsimtsumrec.bandcamp.com/*": 404,
+  "sites": 200
+ },
+ "wikidata": {
+  "noms": {
+   "en": {
+    "language": "en",
+    "value": "Mauk Tenieb"
+   },
+   "fr": {
+    "language": "fr",
+    "value": "Mauk Tenieb"
+   },
+   "ru": {
+    "language": "ru",
+    "value": "Ружьё-Бездна"
+   }
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "Musician and transmedia worldbuilder"
+   }
+  },
+  "alias": {
+   "en": [
+    {
+     "language": "en",
+     "value": "Auvergne"
+    },
+    {
+     "language": "en",
+     "value": "C7H5N3O6"
+    },
+    {
+     "language": "en",
+     "value": "Cadaver Synod"
+    },
+    {
+     "language": "en",
+     "value": "Croisière Noire"
+    },
+    {
+     "language": "en",
+     "value": "dogXim"
+    },
+    {
+     "language": "en",
+     "value": "Grand Colonel"
+    },
+    {
+     "language": "en",
+     "value": "Hátra Lövés"
+    },
+    {
+     "language": "en",
+     "value": "Honey Buzzard"
+    },
+    {
+     "language": "en",
+     "value": "Maiden Call"
+    },
+    {
+     "language": "en",
+     "value": "Poisoned Well"
+    },
+    {
+     "language": "en",
+     "value": "Quintina"
+    },
+    {
+     "language": "en",
+     "value": "Rosy Fingers"
+    },
+    {
+     "language": "en",
+     "value": "Silent Pact"
+    },
+    {
+     "language": "en",
+     "value": "Truce"
+    },
+    {
+     "language": "en",
+     "value": "Ts'ui Pên"
+    },
+    {
+     "language": "en",
+     "value": "Unkle Maukie"
+    },
+    {
+     "language": "en",
+     "value": "Naphta-Kerema"
+    },
+    {
+     "language": "en",
+     "value": "Plague of Justinian"
+    },
+    {
+     "language": "en",
+     "value": "Aube"
+    },
+    {
+     "language": "en",
+     "value": "Malika"
+    },
+    {
+     "language": "en",
+     "value": "Chrême"
+    },
+    {
+     "language": "en",
+     "value": "Ruzhyo-Bezdna"
+    },
+    {
+     "language": "en",
+     "value": "↑héé↑è↑e"
+    },
+    {
+     "language": "en",
+     "value": "Ружьё-Бездна"
+    }
+   ],
+   "ru": [
+    {
+     "language": "ru",
+     "value": "Ружьё-Бездна"
+    },
+    {
+     "language": "ru",
+     "value": "Ружье-Бездна"
+    }
+   ]
+  },
+  "liens": {},
+  "faits": [
+   [
+    "nature de l’élément",
+    "être humain",
+    "P31"
+   ],
+   [
+    "occupation",
+    "musicien ou musicienne",
+    "P106"
+   ],
+   [
+    "occupation",
+    "écrivain ou écrivaine",
+    "P106"
+   ],
+   [
+    "occupation",
+    "artiste vidéo",
+    "P106"
+   ],
+   [
+    "occupation",
+    "photographe",
+    "P106"
+   ],
+   [
+    "occupation",
+    "concepteur ou conceptrice de jeu",
+    "P106"
+   ],
+   [
+    "site officiel",
+    "https://mauktenieb.github.io/",
+    "P856"
+   ],
+   [
+    "identifiant ORCID",
+    "0009-0007-9096-8267",
+    "P496"
+   ],
+   [
+    "identifiant Discogs d'un artiste",
+    "9104440",
+    "P1953"
+   ],
+   [
+    "identifiant Bandcamp",
+    "mauktenieb",
+    "P3283"
+   ],
+   [
+    "identifiant Spotify d'un artiste",
+    "46TR4jGT6eQwpw27q6zSQ5",
+    "P1902"
+   ],
+   [
+    "indicateur YouTube",
+    "mauktenieb",
+    "P11245"
+   ],
+   [
+    "identifiant GitHub",
+    "MaukTenieb",
+    "P2037"
+   ],
+   [
+    "identifiant Instagram d'un profil",
+    "mauktenieb",
+    "P2003"
+   ],
+   [
+    "identifiant Facebook",
+    "mauktenieb",
+    "P2013"
+   ],
+   [
+    "identifiant X d'un compte",
+    "mauktenieb",
+    "P2002"
+   ],
+   [
+    "identifiant Threads d'un profil",
+    "mauktenieb",
+    "P11892"
+   ],
+   [
+    "genre",
+    "Illbient",
+    "P136"
+   ],
+   [
+    "genre",
+    "intelligent dance music",
+    "P136"
+   ],
+   [
+    "genre",
+    "hip-hop expérimental",
+    "P136"
+   ],
+   [
+    "genre",
+    "album-concept",
+    "P136"
+   ],
+   [
+    "genre",
+    "experimental dub",
+    "P136"
+   ],
+   [
+    "identifiant MusicBrainz d'un artiste",
+    "701a6795-f583-4567-b8f4-0d05f961d63f",
+    "P434"
+   ],
+   [
+    "identifiant de chaîne YouTube",
+    "UCsYxJt19tb_ZLjVoTGgf5Mg",
+    "P2397"
+   ]
+  ]
+ },
+ "wd Mauk Tenieb": [
+  [
+   "Q141544315",
+   "Musician and transmedia worldbuilder"
+  ]
+ ],
+ "wd Korhogo Fauna": [],
+ "wd Tsimtsum Rec": [],
+ "orcid": {
+  "orcid-identifier": {
+   "uri": "https://orcid.org/0009-0007-9096-8267",
+   "path": "0009-0007-9096-8267",
+   "host": "orcid.org"
+  },
+  "preferences": {
+   "locale": "en"
+  },
+  "history": {
+   "creation-method": "DIRECT",
+   "completion-date": null,
+   "submission-date": {
+    "value": 1780934125052
+   },
+   "last-modified-date": {
+    "value": 1796517648591
+   },
+   "claimed": true,
+   "source": null,
+   "deactivation-date": null,
+   "verified-email": true,
+   "verified-primary-email": true
+  },
+  "person": {
+   "last-modified-date": {
+    "value": 1790088709331
+   },
+   "name": {
+    "created-date": {
+     "value": 1780934125232
+    },
+    "last-modified-date": {
+     "value": 1780934125232
+    },
+    "given-names": {
+     "value": "Mauk"
+    },
+    "family-name": {
+     "value": "Tenieb"
+    },
+    "credit-name": null,
+    "source": null,
+    "visibility": "public",
+    "path": "0009-0007-9096-8267"
+   },
+   "other-names": {
+    "last-modified-date": {
+     "value": 1780934257512
+    },
+    "other-name": [
+     {
+      "created-date": {
+       "value": 1780934257512
+      },
+      "last-modified-date": {
+       "value": 1780934257512
+      },
+      "source": {
+       "source-orcid": {
+        "uri": "https://orcid.org/0009-0007-9096-8267",
+        "path": "0009-0007-9096-8267",
+        "host": "orcid.org"
+       },
+       "source-client-id": null,
+       "source-name": {
+        "value": "Mauk Tenieb"
+       },
+       "assertion-origin-orcid": null,
+       "assertion-origin-client-id": null,
+       "assertion-origin-name": null
+      },
+      "content": "Unkle Maukie",
+      "visibility": "public",
+      "path": "/0009-0007-9096-8267/other-names/2230727",
+      "put-code": 2230727,
+      "display-index": 1
+     }
+    ],
+    "path": "/0009-0007-9096-8267/other-names"
+   },
+   "biography": {
+    "created-date": {
+     "value": 1781017712772
+    },
+    "last-modified-date": {
+     "value": 1796517648591
+    },
+    "content": "Transmedia Underground Worldbuilder —\n\nMauk Tenieb\n\naka\n\nUnkle Maukie,\n\nHoney Buzzard/Chrême/Ruzhyo-Bezdna/Ружьё-Бездна,\nAube/Rosy Fingers,\nPlague of Justinian,\nMalika/Quintina,\nNaphta-Kerema,\nTruce/↑héé↑è↑e,\nCadaver Synod,\nCroisière Noire,\nGrand Colonel,\nPoisoned Well,\nHátra Lövés,\nMaiden Call,\nC7H5N3O6,\nSilent Pact,\nAuvergne,\nTs'ui Pên,\ndogXim,\n\n…are all part of the Korhogo Fauna,\n\naka Hordalék or the Masks,\n\nin Korhogo — a Science Fiction world\n\n[Jorge Luis Borges, William Seward Burroughs, Evald Ilyenkov...]\n\nand an uncanny crucible-platform for:\n\nExperimental Hip-Hop, Concept Albums, Illbient, IDM, Experimental Dub —\n\nalso:\n\nRPG,\nGames,\nVideos,\nPictures,\nCollaborations,\nLiterature (massive diary).\n\nNotable meetings — Childhood, concert-pianist grandmother, door closed, entire pieces for yours truly. Oh, a lot of comics along the way (Josep María Beà's Taberna Galáctica, John Wagner's Strontium Dog...) Plus André LeBlanc's gorgeous Bible (I love theology). Hawkmoon old-school RPG too (thanks for the virus!). And Philip K Dick's elaborate oddity — of course. Late 1990s? Random workmate put me onto WordSound tracks while, around that time, Ångstrom Records co-founder — in our boring hometown — played some IDM and noise music in his tiny flat. (Dude was this towering bearded guy.) Out of the fanzine melting pot came a profound friendship with a future Marvel penciller I met in a downtown comics shop. Both shop and relationship sadly vanished around the same time I guess. Now, some shitty, soulless clothes place — mh. Early 2000s? Joel Peter Witkin (live interpreting gig I took on the spot): wine with this Christianity aficionado, intimate/intricate/incarnated thoughts; tons of drawings on the restaurant tablecloth. Then started a novel, about a wig-wearing writing dog, with a serious Spanish fella who almost won the 1994 Nadal Prize and \"sold four times more than the actual winner\". Later, in Budapest-Ithaka, anonymous (and silent) Cigány (Roma) Ulysses walking down the street during — I remember the vertigo — what I must call a Meursault episode. Late 2010s, prominent Magnum member I spent time with called my visual work \"intense and strong\". More recently? Fire Beninois, an outrageously talented French protean artist, and our shared Tsimtsum electronic crazy-lore.\n\nYep.\n\nArtist: https://github.com/MaukTenieb\nWork: https://mauktenieb.github.io/katabase\nMusic and sales: https://mauktenieb.bandcamp.com\nJournal: https://korhogo.substack.com\n__\n\nCritical Reception:\n\nRoberto Bolognese\n\"Every hundred feet, the shit gets thicker.\"\n\nUmberto Okay\n\"Poor references...\"\n\nJorge Luis Bored\n\"Started counting rooms. Lost interest around... forty.\"\n\nWilliam S. Narrows\n\"Wow. Instant cold turkey.\"\n\nPhilip Day Kick\n\"This crap can't be untrue!\"\n\nClive Parker\n\"The monsters complained about the lack of documentation.\"\n\nMauk Tenieb\n\"What?!\"",
+    "visibility": "public",
+    "path": "/0009-0007-9096-8267/biography"
+   },
+   "researcher-urls": {
+    "last-modified-date": {
+     "value": 1790005512750
+    },
+    "researcher-url": [
+     {
+      "created-date": {
+       "value": 1780934692015
+      },
+      "last-modified-date": {
+       "value": 1790005512750
+      },
+      "source": {
+       "source-orcid": {
+        "uri": "https://orcid.org/0009-0007-9096-8267",
+        "path": "0009-0007-9096-8267",
+        "host": "orcid.org"
+       },
+       "source-client-id": null,
+       "source-name": {
+        "value": "Mauk Tenieb"
+       },
+       "assertion-origin-orcid": null,
+       "assertion-origin-client-id": null,
+       "assertion-origin-name": null
+      },
+      "url-name": "​​👤​ Artist",
+      "url": {
+       "value": "https://github.com/MaukTenieb"
+      },
+      "visibility": "public",
+      "path": "/0009-0007-9096-8267/researcher-urls/6315283",
+      "put-code": 6315283,
+      "display-index": 2
+     },
+     {
+      "created-date": {
+       "value": 1789097634901
+      },
+      "last-modified-date": {
+       "value": 1790005512750
+      },
+      "source": {
+       "source-orcid": {
+        "uri": "https://orcid.org/0009-0007-9096-8267",
+        "path": "0009-0007-9096-8267",
+        "host": "orcid.org"
+       },
+       "source-client-id": null,
+       "source-name": {
+        "value": "Mauk Tenieb"
+       },
+       "assertion-origin-orcid": null,
+       "assertion-origin-client-id": null,
+       "assertion-origin-name": null
+      },
+      "url-name": "​​​​🏛️​ Visit",
+      "url": {
+       "value": "https://mauktenieb.github.io/katabase/"
+      },
+      "visibility": "public",
+      "path": "/0009-0007-9096-8267/researcher-urls/6571311",
+      "put-code": 6571311,
+      "display-index": 1
+     }
+    ],
+    "path": "/0009-0007-9096-8267/researcher-urls"
+   },
+   "emails": {
+    "last-modified-date": null,
+    "email": [],
+    "path": "/0009-0007-9096-8267/email"
+   },
+   "addresses": {
+    "last-modified-date": null,
+    "address": [],
+    "path": "/0009-0007-9096-8267/address"
+   },
+   "keywords": {
+    "last-modified-date": {
+     "value": 1790088709331
+    },
+    "keyword": [
+     {
+      "created-date": {
+       "value": 1780934766749
+      },
+      "last-modified-date": {
+       "value": 1780943937168
+      },
+      "source": {
+       "source-orcid": {
+        "uri": "https://orcid.org/0009-0007-9096-8267",
+        "path": "0009-0007-9096-8267",
+        "host": "orcid.org"
+       },
+       "source-client-id": null,
+       "source-name": {
+        "value": "Mauk Tenieb"
+       },
+       "assertion-origin-orcid": null,
+       "assertion-origin-client-id": null,
+       "assertion-origin-name": null
+      },
+      "content": "Worldbuilding",
+      "visibility": "public",
+      "path": "/0009-0007-9096-8267/keywords/5507635",
+      "put-code": 5507635,
+      "display-index": 7
+     },
+     {
+      "created-date": {
+       "value": 1780934766743
+      },
+      "last-modified-date": {
+       "value": 1790088709331
+      },
+      "source": {
+       "source-orcid": {
+        "uri": "https://orcid.org/0009-0007-9096-8267",
+        "path": "0009-0007-9096-8267",
+        "host": "orcid.org"
+       },
+       "source-client-id": null,
+       "source-name": {
+        "value": "Mauk Tenieb"
+       },
+       "assertion-origin-orcid": null,
+       "assertion-origin-client-id": null,
+       "assertion-origin-name": null
+      },
+      "content": "Oil Industry",
+      "visibility": "public",
+      "path": "/0009-0007-9096-8267/keywords/5507633",
+      "put-code": 5507633,
+      "display-index": 6
+     },
+     {
+      "created-date": {
+       "value": 1780934766740
+      },
+      "last-modified-date": {
+       "value": 1790088709331
+      },
+      "source": {
+       "source-orcid": {
+        "uri": "https://orcid.org/0009-0007-9096-8267",
+        "path": "0009-0007-9096-8267",
+        "host": "orcid.org"
+       },
+       "source-client-id": null,
+       "source-name": {
+        "value": "Mauk Tenieb"
+       },
+       "assertion-origin-orcid": null,
+       "assertion-origin-client-id": null,
+       "assertion-origin-name": null
+      },
+      "content": "Ritualism",
+      "visibility": "public",
+      "path": "/0009-0007-9096-8267/keywords/5507632",
+      "put-code": 5507632,
+      "display-index": 5
+     },
+     {
+      "created-date": {
+       "value": 1780943924080
+      },
+      "last-modified-date": {
+       "value": 1790088709331
+      },
+      "source": {
+       "source-orcid": {
+        "uri": "https://orcid.org/0009-0007-9096-8267",
+        "path": "0009-0007-9096-8267",
+        "host": "orcid.org"
+       },
+       "source-client-id": null,
+       "source-name": {
+        "value": "Mauk Tenieb"
+       },
+       "assertion-origin-orcid": null,
+       "assertion-origin-client-id": null,
+       "assertion-origin-name": null
+      },
+      "content": "Economy",
+      "visibility": "public",
+      "path": "/0009-0007-9096-8267/keywords/5507978",
+      "put-code": 5507978,
+      "display-index": 4
+     },
+     {
+      "created-date": {
+       "value": 1780943937149
+      },
+      "last-modified-date": {
+       "value": 1790088709331
+      },
+      "source": {
+       "source-orcid": {
+        "uri": "https://orcid.org/0009-0007-9096-8267",
+        "path": "0009-0007-9096-8267",
+        "host": "orcid.org"
+       },
+       "source-client-id": null,
+       "source-name": {
+        "value": "Mauk Tenieb"
+       },
+       "assertion-origin-orcid": null,
+       "assertion-origin-client-id": null,
+       "assertion-origin-name": null
+      },
+      "content": "Technology",
+      "visibility": "public",
+      "path": "/0009-0007-9096-8267/keywords/5507979",
+      "put-code": 5507979,
+      "display-index": 3
+     },
+     {
+      "created-date": {
+       "value": 1790088709319
+      },
+      "last-modified-date": {
+       "value": 1790088709319
+      },
+      "source": {
+       "source-orcid": {
+        "uri": "https://orcid.org/0009-0007-9096-8267",
+        "path": "0009-0007-9096-8267",
+        "host": "orcid.org"
+       },
+       "source-client-id": null,
+       "source-name": {
+        "value": "Mauk Tenieb"
+       },
+       "assertion-origin-orcid": null,
+       "assertion-origin-client-id": null,
+       "assertion-origin-name": null
+      },
+      "content": "Transmedia",
+      "visibility": "public",
+      "path": "/0009-0007-9096-8267/keywords/5877567",
+      "put-code": 5877567,
+      "display-index": 2
+     },
+     {
+      "created-date": {
+       "value": 1790088709317
+      },
+      "last-modified-date": {
+       "value": 1790088709317
+      },
+      "source": {
+       "source-orcid": {
+        "uri": "https://orcid.org/0009-0007-9096-8267",
+        "path": "0009-0007-9096-8267",
+        "host": "orcid.org"
+       },
+       "source-client-id": null,
+       "source-name": {
+        "value": "Mauk Tenieb"
+       },
+       "assertion-origin-orcid": null,
+       "assertion-origin-client-id": null,
+       "assertion-origin-name": null
+      },
+      "content": "Science Fiction",
+      "visibility": "public",
+      "path": "/0009-0007-9096-8267/keywords/5877566",
+      "put-code": 5877566,
+      "display-index": 1
+     }
+    ],
+    "path": "/0009-0007-9096-8267/keywords"
+   },
+   "external-identifiers": {
+    "last-modified-date": null,
+    "external-identifier": [],
+    "path": "/0009-0007-9096-8267/external-identifiers"
+   },
+   "path": "/0009-0007-9096-8267/person"
+  },
+  "activities-summary": {
+   "last-modified-date": {
+    "value": 1784533947425
+   },
+   "distinctions": {
+    "last-modified-date": null,
+    "affiliation-group": [],
+    "path": "/0009-0007-9096-8267/distinctions"
+   },
+   "educations": {
+    "last-modified-date": null,
+    "affiliation-group": [],
+    "path": "/0009-0007-9096-8267/educations"
+   },
+   "employments": {
+    "last-modified-date": null,
+    "affiliation-group": [],
+    "path": "/0009-0007-9096-8267/employments"
+   },
+   "fundings": {
+    "last-modified-date": null,
+    "group": [],
+    "path": "/0009-0007-9096-8267/fundings"
+   },
+   "invited-positions": {
+    "last-modified-date": null,
+    "affiliation-group": [],
+    "path": "/0009-0007-9096-8267/invited-positions"
+   },
+   "memberships": {
+    "last-modified-date": null,
+    "affiliation-group": [],
+    "path": "/0009-0007-9096-8267/memberships"
+   },
+   "peer-reviews": {
+    "last-modified-date": null,
+    "group": [],
+    "path": "/0009-0007-9096-8267/peer-reviews"
+   },
+   "qualifications": {
+    "last-modified-date": null,
+    "affiliation-group": [],
+    "path": "/0009-0007-9096-8267/qualifications"
+   },
+   "research-resources": {
+    "last-modified-date": null,
+    "group": [],
+    "path": "/0009-0007-9096-8267/research-resources"
+   },
+   "services": {
+    "last-modified-date": null,
+    "affiliation-group": [],
+    "path": "/0009-0007-9096-8267/services"
+   },
+   "works": {
+    "last-modified-date": {
+     "value": 1784533947425
+    },
+    "group": [
+     {
+      "last-modified-date": {
+       "value": 1784533947425
+      },
+      "external-ids": {
+       "external-id": []
+      },
+      "work-summary": [
+       {
+        "put-code": 221195787,
+        "created-date": {
+         "value": 1784533801935
+        },
+        "last-modified-date": {
+         "value": 1784533947425
+        },
+        "source": {
+         "source-orcid": {
+          "uri": "https://orcid.org/0009-0007-9096-8267",
+          "path": "0009-0007-9096-8267",
+          "host": "orcid.org"
+         },
+         "source-client-id": null,
+         "source-name": {
+          "value": "Mauk Tenieb"
+         },
+         "assertion-origin-orcid": null,
+         "assertion-origin-client-id": null,
+         "assertion-origin-name": null
+        },
+        "title": {
+         "title": {
+          "value": "Korhogo Fauna"
+         },
+         "subtitle": {
+          "value": "Transmedia Rabbit Hole, Underground Hub & Lore"
+         },
+         "translated-title": null
+        },
+        "external-ids": {
+         "external-id": []
+        },
+        "url": {
+         "value": "https://mauktenieb.github.io/korhogo"
+        },
+        "type": "online-resource",
+        "publication-date": {
+         "year": {
+          "value": "2026"
+         },
+         "month": {
+          "value": "06"
+         },
+         "day": {
+          "value": "01"
+         }
+        },
+        "journal-title": {
+         "value": "Korhogo"
+        },
+        "visibility": "public",
+        "path": "/0009-0007-9096-8267/work/221195787",
+        "display-index": "0"
+       }
+      ]
+     },
+     {
+      "last-modified-date": {
+       "value": 1780945353279
+      },
+      "external-ids": {
+       "external-id": []
+      },
+      "work-summary": [
+       {
+        "put-code": 217094468,
+        "created-date": {
+         "value": 1780944575102
+        },
+        "last-modified-date": {
+         "value": 1780945353279
+        },
+        "source": {
+         "source-orcid": {
+          "uri": "https://orcid.org/0009-0007-9096-8267",
+          "path": "0009-0007-9096-8267",
+          "host": "orcid.org"
+         },
+         "source-client-id": null,
+         "source-name": {
+          "value": "Mauk Tenieb"
+         },
+         "assertion-origin-orcid": null,
+         "assertion-origin-client-id": null,
+         "assertion-origin-name": null
+        },
+        "title": {
+         "title": {
+          "value": "What Is Rope?"
+         },
+         "subtitle": {
+          "value": "I need a sub-sub-genre. A fresh one. Why? Just because."
+         },
+         "translated-title": null
+        },
+        "external-ids": {
+         "external-id": []
+        },
+        "url": {
+         "value": "https://mauktenieb.medium.com/rope-2637ed456663"
+        },
+        "type": "online-resource",
+        "publication-date": {
+         "year": {
+          "value": "2025"
+         },
+         "month": {
+          "value": "03"
+         },
+         "day": {
+          "value": "25"
+         }
+        },
+        "journal-title": {
+         "value": "Korhogo"
+        },
+        "visibility": "public",
+        "path": "/0009-0007-9096-8267/work/217094468",
+        "display-index": "0"
+       }
+      ]
+     }
+    ],
+    "path": "/0009-0007-9096-8267/works"
+   },
+   "path": "/0009-0007-9096-8267/activities"
+  },
+  "path": "/0009-0007-9096-8267"
+ },
+ "listenbrainz": null,
+ "code": null,
+ "archives": [
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-arabic-illbient-korhogo-rec-2022",
+   "title": "Arabic Illbient"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-interzone-m.-live-mix-110-c-korhogo-rec-2023",
+   "title": "Interzone M. (Live Mix 110)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-49.3-cacator-take",
+   "title": "49.3 (Cacator take)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "furia-2",
+   "title": "Furia - Griefs (Part II on III)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-local-rws-vs-global-rw",
+   "title": "Local RWs vs Global RW"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-ali-neon_202302",
+   "title": "Ali Neon"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-ropes-tribute-to-seb-angstrom-f.-aka-gdz-live-mix-153-korhogo-rec-2023",
+   "title": "Ropes (Tribute to Seb 'Ångstrom' F. aka GDZ) - Live Mix 153"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-african-alien",
+   "title": "African-Alien (Live Mix 151)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-death-of-a-blackshirt",
+   "title": "Death of a Blackshirt - Still raised arms and head but now towards the ground (Gravity Take)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-kalb-qadhir-min-al-interzone-dirty-dog-of-interzone-live-mix-111",
+   "title": "Kalb qadhir min al-Interzone (Dirty Dog of Interzone), Live Mix 111"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-live-mix-139",
+   "title": "Legvörösebb Királynő (Live Mix 139)"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-127",
+   "title": "the lowdown on Mad Wasp Radio - Episode 127"
+  },
+  {
+   "identifier": "MadWaspRadio.thelowdown.153",
+   "title": "the lowdown on Mad Wasp Radio - Episode 153"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-209",
+   "title": "Mad Wasp Radio.thelowdown. 209"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "joan-narcisse-sound-of-interzone-live-mixes-115-116",
+   "title": "Joan & Narcisse (Sound of Interzone, Live Mixes 115 & 116)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-jean-misere-la-commune-of-interzone",
+   "title": "Jean Misère (Paris Commune of Interzone)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-darius",
+   "title": "Darius"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mt-seinundzeit.wav",
+   "title": "Sein und Zeit"
+  },
+  {
+   "creator": "Nowaki",
+   "identifier": "nowaki-discography",
+   "title": "(Label) Nowaki Discography"
+  },
+  {
+   "identifier": "madwasp.radio.thelowdown.089",
+   "title": "the lowdown on Mad Wasp Radio - Episode 89"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-lyon",
+   "title": "Lyon"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-250",
+   "title": "the lowdown on Mad Wasp Radio - Episode 250"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-361",
+   "title": "the lowdown on Mad Wasp Radio - Episode 361"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-156",
+   "title": "the lowdown on Mad Wasp Radio - Episode 156"
+  },
+  {
+   "identifier": "fav-mauk_tenieb",
+   "title": "Mauk Tenieb Favorites"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-mouvement",
+   "title": "Mouvement"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-a-vilag-c-korhogo-rec-2023",
+   "title": "A Világ"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-metal-rojo-pan-de-la-tierra-live-mix-149",
+   "title": "Metal rojo (Pan de la tierra) - Live Mix 149"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "image3A162842_Glitch17",
+   "title": "An image from Mauk Tenieb, in red"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-notre-jeunesse",
+   "title": "Notre Jeunesse"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-villa-muniria-2",
+   "title": "Villa Muniria 2"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-free-wolf",
+   "title": "Free Wolf in da Muthafuckin' Sheepfold (Live Mix 132)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-generativ-sarmany",
+   "title": "Mauk TENIEB Generatív Sármány (Korhogo Rec, 2023)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-damascus",
+   "title": "Damascus"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-arum-below",
+   "title": "Arum Below"
+  },
+  {
+   "identifier": "mauk-tenieb-christianophilia_202307",
+   "title": "_"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-less-lethal-riot-guns-are-newspeak",
+   "title": "Less-Lethal Riot Guns are Newspeak"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "seez-2",
+   "title": "Seez"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-freewolf",
+   "title": "Free Wolf in da Muthafuckin' Sheepfold (Live Mix 132)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-cantina-burroughs",
+   "title": "Cantina Burroughs"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-patria-o-muerte-live-mix-147-c-korhogo-rec-2023",
+   "title": "¡Patria o Muerte! - Live Mix 147"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-184",
+   "title": "the lowdown on Mad Wasp Radio - Episode 184"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-228",
+   "title": "the lowdown on Mad Wasp Radio - Episode 228"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-130",
+   "title": "the lowdown on Mad Wasp Radio - Episode 130"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-black-meat-radio",
+   "title": "Black Meat Radio"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-vanquished-of-the-history",
+   "title": "Vanquished of the History"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-mgntc-mngl",
+   "title": "Mgntc Mngl"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-rich-leftists-always-want-to-educate-you",
+   "title": "Rich leftists always want to educate you in case even the slightest ounce of Common Decency were to emerge and tarnish the divine sun of their capitalist interests"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-tangiers",
+   "title": "Tangier"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-265",
+   "title": "the lowdown on Mad Wasp Radio - Episode 265"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-maro-cop-interzone-live-mix-109-c-korhogo-rec-2023",
+   "title": "MaroCop Interzone (Live Mix 109)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-mystagogie-legion",
+   "title": "Mystagogie-Légion (Ces Marques brûlées)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-serkento",
+   "title": "Serkentő (Illbient Take) - Live Mix 162"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-generativ",
+   "title": "Generatív (Generatív Sármány + Dog)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-layla",
+   "title": "Layla (Live Mix 120)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-do-peppers-ghosts-dream",
+   "title": "Do Pepper's Ghosts Dream?"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-20y-20k.pt-2.173",
+   "title": "the lowdown on Mad Wasp Radio - Episode 173 - 20y20k pt 2"
+  },
+  {
+   "identifier": "madwaspradio.thelowdown.082",
+   "title": "the lowdown on Mad Wasp Radio - Episode 82"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-146",
+   "title": "the lowdown on Mad Wasp Radio - Episode 146"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-178",
+   "title": "the lowdown on Mad Wasp Radio - Episode 178"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-233",
+   "title": "the lowdown on Mad Wasp Radio - Episode 233"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-agapute",
+   "title": "Agapute (Tribute to Primate Recordings, Live Mix 133)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-az-melochondria-korhogo-rec-2023",
+   "title": "AZ !=! Mèlochondria"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-free-wolf-in-da-muthafuckin-sheepfold",
+   "title": "Free Wolf in da Muthafuckin' Sheepfold (Live Mix 132)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-coram-inc.-live-mix-1128",
+   "title": "Coram Inc. (Live Mix 118)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "korhogo",
+   "title": "Korhogo - The Lore"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-legvorosebb-kiralyno",
+   "title": "Legvörösebb Királynő (Live Mix 139)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-marcabru",
+   "title": "Marcabru"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-christianophilia",
+   "title": "Christianophilia v.2"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-der-golem-mola-gole",
+   "title": "Der Golem, Mola Golem (Live Mix 124)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-shia-34-live-mix-134-c-korhogo-rec-2023",
+   "title": "SHIA-34 (Live Mix 134)"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-116",
+   "title": "the lowdown on Mad Wasp Radio - Episode 116"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-ship-with-blue-sensors",
+   "title": "Ship with Blue Sensors"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauktenieb-penzem",
+   "title": "Pénzem (Live Mix 161)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-villa-muniria",
+   "title": "Villa Muniria - Live Mix 135"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-ehes-live-mix-148",
+   "title": "Éhes (Live Mix 148)"
+  },
+  {
+   "creator": "SparrowLegs (雀腿)",
+   "identifier": "kalpaplayer-day1",
+   "title": "Kalpaplayer · Day 1 · SparrowLegs (雀腿)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-shia",
+   "title": "SHIA"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mt-somme",
+   "title": "Somme [Tribute to Joshua P. Davis] - Live Mix 126"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-arabic-illbient",
+   "title": "Mauk TENIEB Arabic Illbient"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-abana",
+   "title": "أَبَانَا (Abana), Live Mix 163"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-great-necklace",
+   "title": "Great Necklace"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-182",
+   "title": "the lowdown on Mad Wasp Radio - Episode 182"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-197",
+   "title": "the lowdown on Mad Wasp Radio - Episode 197"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-192",
+   "title": "the lowdown on Mad Wasp Radio - Episode 192"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-hova-menjunk",
+   "title": "Hova Menjünk"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-many-pulsar",
+   "title": "Many Pulsar$"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-shore-korhogo-rec-2023",
+   "title": "Shore"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-au-devant",
+   "title": "Au-Devant !"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-what-unites-us-live-mix-154",
+   "title": "What Unites Us (Live Mix 154)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-brigades-internationanles-korhogo-rec-2023_202303",
+   "title": "Brigades internationales"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "daiquiri-the-desert",
+   "title": "Daiquiri the Desert (Live Mix 143)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-phasing-tribute-to-paul-kalkbrennerc-korhogo-rec-2023",
+   "title": "Phasing Tribute to Paul Kalkbrenner"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-vowarts-internationale-brigade-c-korhogo-rec-2023",
+   "title": "Vowärts Internationale Brigade"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-all-interzone-is-uncanny-valley-live-mix-152",
+   "title": "All Interzone is Uncanny Valley (Live Mix 152)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-carthago-our-times",
+   "title": "Carthago, Our Times"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-le-monde-come",
+   "title": "Le Monde Côme"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-live-mix-57-2-clark-nova",
+   "title": "2 Clark-Nova (Live Mix 57)"
+  },
+  {
+   "identifier": "mauk-tenieb-narcisse-tribute-to-hft-korhogo-rec-2022",
+   "title": "_"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-268",
+   "title": "the lowdown on Mad Wasp Radio - Episode 268"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "furia-3",
+   "title": "Furia - ResigNation (Part III on III)"
+  },
+  {
+   "identifier": "49-3-cacator-take",
+   "title": "-"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "saint-john-is-fine-mixtape",
+   "title": "Saint John is Fine"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-live-mix-156",
+   "title": "Live Mix 156"
+  },
+  {
+   "identifier": "fav-mauk_tenieb449",
+   "title": "Mauk Tenieb aka Unkle Maukie Favorites"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-all-is-allowed-and-nothings-possible",
+   "title": "All is allowed and nothing's possible"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-christian-nineveh",
+   "title": "Christian Nineveh"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-muthos",
+   "title": "Muthos"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-20kbpsrec-birthday.-117",
+   "title": "the lowdown on Mad Wasp Radio - Episode 117 - 20kbps.net Birthday Special"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-szep-lona-live-mix-155",
+   "title": "Szép Leona (Live Mix 155)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-f-sharp-138-live-mix-164",
+   "title": "F-Sharp 138 (Live Mix 164)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-jeters-madlands-level-1-korhogo-rec-2022",
+   "title": "Jeter's Madlands (Level 1)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-tribute-to-serge-gainsbourg",
+   "title": "Tribute to Serge Gainsbourg (NR)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-tribute-to-gg-alin-trouble-is-my-business",
+   "title": "Tribute to GG Allin (Trouble is my Business)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-antonin-artaud-jai-appris-hier",
+   "title": "Antonin Artaud (J'ai appris hier - To Have Done with the Judgement of God)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-cassette-zero-c-korhogo-rec-2023",
+   "title": "Cassette Zero"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "furia-1",
+   "title": "Furia - Lake of Acid (Part I on III)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-brigades-internationanles-korhogo-rec-2023",
+   "title": "Brigades internationales"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-336",
+   "title": "the lowdown on Mad Wasp Radio - Episode 336"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-123",
+   "title": "the lowdown on Mad Wasp Radio - Episode 123"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-mixtape-c-korhogo-mauk-tenieb",
+   "title": "Ordem e Caos"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-toni-keseru",
+   "title": "Toni Keserü"
+  },
+  {
+   "creator": "June Lauren Prescott",
+   "identifier": "JuneLaurenPrescottHitting30ForTheFirstTime",
+   "title": "June Lauren Prescott â Hitting 30 For The First Time"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mt-114",
+   "title": "114"
+  },
+  {
+   "creator": "Origami Repetika",
+   "identifier": "8R183",
+   "title": "[8R183]"
+  },
+  {
+   "creator": "Auvergne",
+   "identifier": "auvergne-court-complexe-live-mix-186-1",
+   "title": "Court Complexe (Live Mix 186)"
+  },
+  {
+   "creator": "C7H5N3O6",
+   "identifier": "c-7-h-5-n-3-o-6-anthropobots-fuck-you-in-the-bayou-c-anthropobot-2024aanthropobot",
+   "title": "Anthropobots Fuck You in the Bayou"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-252",
+   "title": "the lowdown on Mad Wasp Radio - Episode 252"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauktenieb-mantrajazzininterzone",
+   "title": "Ritual Jazz in Interzone"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-1941",
+   "title": "1941"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-interzone-is-internet-bad-to-the-bone-officer-take",
+   "title": "Interzone is Internet (Bad-to-the-bone Officer Take)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-k",
+   "title": "K."
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-k.-new-take-korhogo-rec-2023",
+   "title": "K. (New Take)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "korhogo-rec-2023-presents-mauk-tenieb-burroughs-illbient-mixtape-01.-stal-02.-l-",
+   "title": "SpineCam 4, Burroughs Illbient [Stal + L'Explosion mortelle (Altar) - Live Mix 108]"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-219",
+   "title": "the lowdown on Mad Wasp Radio - Episode 219"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.larsht-you-should-know-the-drill-by-now.-168",
+   "title": "the lowdown on Mad Wasp Radio - Episode 168"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-124",
+   "title": "the lowdown on Mad Wasp Radio - Episode 124"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-137",
+   "title": "the lowdown on Mad Wasp Radio - Episode 137"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-150",
+   "title": "the lowdown on Mad Wasp Radio - Episode 150"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-interzone-is-internet",
+   "title": "Interzone is Internet (Bad-to-the-bone Officer Take)"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-235",
+   "title": "the lowdown on Mad Wasp Radio - Episode 235"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "green-mills-live-mix-12",
+   "title": "Green Mills Live Mix 12"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-261",
+   "title": "the lowdown on Mad Wasp Radio - Episode 261"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-289",
+   "title": "Mad Wasp Radio.thelowdown. 289"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "dantes-cantina",
+   "title": "Dante's Cantina [Törött-Bőr Take]"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-jean-misere-paris-commune-of-interzone-korhogo-rec-2023",
+   "title": "Jean Misère (Paris Commune of Interzone)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-mugwump",
+   "title": "Mugwump"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-teknosok-live-mix-91",
+   "title": "Teknősök (Live Mix 91)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "united-states-of-empire",
+   "title": "United States of Empire"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-libri-carolini",
+   "title": "Libri Carolini"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-tribute-to-miles-davis-korhogo-rec-2023",
+   "title": "Tribute to Miles Davis"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-x",
+   "title": "X"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-143",
+   "title": "the lowdown on Mad Wasp Radio - Episode 143"
+  },
+  {
+   "creator": "Ts'ui Pên",
+   "identifier": "tsui-pen-el-jardin-de-senderos-que-se-bifurcan",
+   "title": "El jardín de senderos que se bifurcan"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "der-golem",
+   "title": "Der Golem"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-216",
+   "title": "the lowdown on Mad Wasp Radio - Episode 216"
+  },
+  {
+   "creator": "dogXim",
+   "identifier": "dog-xim-entering-the-dogxim-c-korhogo-rec-2024",
+   "title": "Entering the Dogxim"
+  },
+  {
+   "creator": "C7H5N3O6",
+   "identifier": "c-7-h-5-n-3-o-6-arts-all-about-dealing-with-evil-c-korhogo-rec-2024",
+   "title": "Art's All About Dealing with Evil"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-je-reputais-presque-pour-faux",
+   "title": "Je réputais presque pour faux tout ce qui n'était que vraisemblable"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-tribute-to-sgm-the-book-of-knots-live-mix-157",
+   "title": "Tribute to SGM & The Book of Knots (Live Mix 157)"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-356",
+   "title": "the lowdown on Mad Wasp Radio - Episode 356"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-217",
+   "title": "the lowdown on Mad Wasp Radio - Episode 217"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "nix_20230704",
+   "title": "Nix (A sűrű petróleumban lángoló szűzgyöngy ló lábai vannak) - Live Mix 141"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "taberna-galactica-tribute-to-penciller-josep-maria-bea",
+   "title": "Taberna Galáctica (Tribute to Penciller Josep Maria Beà)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "nix-a-suru-petroleumban-langolo-szuzgyongy-lo-labai-vannak-live-mix-141-1",
+   "title": "Nix (A sűrű petróleumban lángoló szűzgyöngy ló lábai vannak) - Live Mix 141"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "20k368",
+   "title": "MAUK TENIEB, Esiön (full Album)"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-169",
+   "title": "the lowdown on Mad Wasp Radio - Episode 169"
+  },
+  {
+   "identifier": "mad-wasp-radio.thelowdown.-201",
+   "title": "Mad Wasp Radio.thelowdown. 201"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-s.-warfare-live-mix-119",
+   "title": "S. Warfare (Live Mix 119)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-ali-neon",
+   "title": "Ali Neon"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-american-gods-live-mix-131",
+   "title": "American Gods (Live Mix 131)"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-autobahn-of-information-korhogo-rec-2023",
+   "title": "Autobahn of Information"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-christian-nineveh_202210",
+   "title": "Christian Nineveh"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "mauk-tenieb-interzone-men-at-work",
+   "title": "Interzone Men at work"
+  },
+  {
+   "creator": "Mauk Tenieb",
+   "identifier": "scam-bug-live-mix-117",
+   "title": "ScamBug (Live Mix 117)"
+  }
+ ],
+ "hn": [],
+ "bluesky": [
+  [
+   "terminal313.bsky.social",
+   "at://did:plc:6q2fueg6tdrv5fhf5jw5lke6/app.bsky.feed.post/3lpox4qc6wc2e",
+   "Smudgy dub, reggae and world music influenced electronica, in a corset of oddness."
+  ],
+  [
+   "mauktenieb.bsky.social",
+   "at://did:plc:pjk5xoiuvpq7ppwszstjykc7/app.bsky.feed.post/3lbcozfadtt2e",
+   "French artist #FireBeninois and I, #MaukTenieb, are super excited to share our latest #music album: #Timtsum 02. It's more than music — it's an entire world with its own #lore. Expect vibes from #electronicmusic, #idm, #illbient & #darkambient. Dive in and enjoy the journey\n\ntsimtsumrec.bandcamp.com"
+  ]
+ ],
+ "commons": [],
+ "wikipedias": [
+  "Illbient",
+  "One Got Fat"
+ ],
+ "livres": [],
+ "commoncrawl": [],
+ "sites_essayes": 630,
+ "comptes": [
+  [
+   "korhogo",
+   "Audiojungle",
+   "https://audiojungle.net/user/korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "Bandlab",
+   "https://www.bandlab.com/korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "Blogspot",
+   "https://korhogo.blogspot.com/?hl=en-US",
+   true
+  ],
+  [
+   "korhogo",
+   "Chess.com",
+   "https://www.chess.com/member/korhogo",
+   true
+  ],
+  [
+   "korhogo",
+   "Duolingo",
+   "https://www.duolingo.com/profile/korhogo",
+   true
+  ],
+  [
+   "korhogo",
+   "Etoro",
+   "https://www.etoro.com/people/korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "Flipboard",
+   "https://flipboard.com/@korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "Gettr",
+   "https://gettr.com/user/korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "GitHub (User)",
+   "https://github.com/korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "HudsonRock",
+   "https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-username?username=korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "Internet Archive Username Mentions",
+   "https://archive.org/search.php?query=korhogo",
+   true
+  ],
+  [
+   "korhogo",
+   "Pastebin",
+   "https://pastebin.com/u/korhogo",
+   true
+  ],
+  [
+   "korhogo",
+   "PayPal.Me",
+   "https://www.paypal.com/paypalme/korhogo",
+   true
+  ],
+  [
+   "korhogo",
+   "Picsart",
+   "https://picsart.com/u/korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "Pinterest",
+   "https://www.pinterest.com/korhogo/",
+   true
+  ],
+  [
+   "korhogo",
+   "Roblox",
+   "https://www.roblox.com/search/users?keyword=korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "Scratch",
+   "https://scratch.mit.edu/users/korhogo/",
+   false
+  ],
+  [
+   "korhogo",
+   "Snapchat",
+   "https://www.snapchat.com/@korhogo",
+   true
+  ],
+  [
+   "korhogo",
+   "SoundCloud",
+   "https://soundcloud.com/korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "TikTok",
+   "https://www.tiktok.com/@korhogo?lang=en",
+   false
+  ],
+  [
+   "korhogo",
+   "Twitch",
+   "https://twitch.tv/korhogo/",
+   false
+  ],
+  [
+   "korhogo",
+   "Vimeo",
+   "https://vimeo.com/korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "WordPress.com (Public)",
+   "https://korhogo.wordpress.com",
+   false
+  ],
+  [
+   "korhogo",
+   "YouTube User2",
+   "https://www.youtube.com/@korhogo",
+   true
+  ],
+  [
+   "korhogo",
+   "themeforest",
+   "https://themeforest.net/user/korhogo",
+   false
+  ],
+  [
+   "korhogo",
+   "tumblr",
+   "https://www.tumblr.com/korhogo",
+   false
+  ],
+  [
+   "mauktenieb",
+   "Bandlab",
+   "https://www.bandlab.com/mauktenieb",
+   true
+  ],
+  [
+   "mauktenieb",
+   "Bluesky Username",
+   "https://bsky.app/profile/mauktenieb.bsky.social",
+   false
+  ],
+  [
+   "mauktenieb",
+   "Flickr",
+   "https://www.flickr.com/photos/mauktenieb/",
+   true
+  ],
+  [
+   "mauktenieb",
+   "GitHub (User)",
+   "https://github.com/mauktenieb",
+   true
+  ],
+  [
+   "mauktenieb",
+   "HuggingFace",
+   "https://huggingface.co/mauktenieb",
+   true
+  ],
+  [
+   "mauktenieb",
+   "Imgur",
+   "https://imgur.com/user/mauktenieb/about",
+   false
+  ],
+  [
+   "mauktenieb",
+   "Linktree",
+   "https://linktr.ee/mauktenieb",
+   true
+  ],
+  [
+   "mauktenieb",
+   "PayPal.Me",
+   "https://www.paypal.com/paypalme/mauktenieb",
+   true
+  ],
+  [
+   "mauktenieb",
+   "Picsart",
+   "https://picsart.com/u/mauktenieb",
+   true
+  ],
+  [
+   "mauktenieb",
+   "Poe.com",
+   "https://poe.com/profile/mauktenieb",
+   true
+  ],
+  [
+   "mauktenieb",
+   "Rarible",
+   "https://rarible.com/mauktenieb",
+   false
+  ],
+  [
+   "mauktenieb",
+   "SoundCloud",
+   "https://soundcloud.com/mauktenieb",
+   true
+  ],
+  [
+   "mauktenieb",
+   "Twitch",
+   "https://twitch.tv/mauktenieb/",
+   false
+  ],
+  [
+   "mauktenieb",
+   "X",
+   "https://x.com/mauktenieb",
+   false
+  ],
+  [
+   "mauktenieb",
+   "YouTube User2",
+   "https://www.youtube.com/@mauktenieb",
+   true
+  ],
+  [
+   "mauktenieb",
+   "freesound",
+   "https://freesound.org/people/mauktenieb/",
+   false
+  ],
+  [
+   "mauktenieb",
+   "tumblr",
+   "https://www.tumblr.com/mauktenieb",
+   true
+  ],
+  [
+   "tsimtsumrec",
+   "Linktree",
+   "https://linktr.ee/tsimtsumrec",
+   true
+  ],
+  [
+   "tsimtsumrec",
+   "YouTube User2",
+   "https://www.youtube.com/@tsimtsumrec",
+   true
+  ]
+ ]
+}
