@@ -1,0 +1,39 @@
+# Relevé public de Mauk Tenieb et de la Korhogo Fauna : catalogues, journal, moteurs. Résultats dans releve/.
+name: releve
+on:
+  workflow_dispatch:
+  push:
+    paths: [.github/workflows/releve.yml]
+permissions:
+  contents: write
+jobs:
+  releve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p releve
+          cat > /tmp/r.mjs <<'E'
+          import { writeFileSync as W } from 'node:fs';
+          const L = [], q = encodeURIComponent, B = {}, add = (n, u) => L.push([n, u]);
+          for (const o of [0, 100, 200, 300]) add('mb-' + o, `https://musicbrainz.org/ws/2/release-group?artist=701a6795-f583-4567-b8f4-0d05f961d63f&limit=100&offset=${o}&inc=artist-credits&fmt=json`);
+          add('mb-fauna', 'https://musicbrainz.org/ws/2/artist?fmt=json&limit=100&query=' + q('comment:korhogo OR "korhogo fauna"'));
+          for (const a of [9104440, 13927882, 14398937, 7996677, 14691885, 18507381]) for (const p of [1, 2]) add(`discogs-${a}-${p}`, `https://api.discogs.com/artists/${a}/releases?per_page=100&page=${p}`);
+          for (const o of [0, 25, 50, 75]) add('substack-' + o, `https://korhogo.substack.com/api/v1/archive?sort=new&limit=25&offset=${o}`);
+          add('apple', 'https://itunes.apple.com/lookup?id=1563527629&entity=album&limit=200');
+          add('deezer', 'https://api.deezer.com/search/album?limit=100&q=' + q('artist:"mauk tenieb"'));
+          const T = ['"Mauk Tenieb"', 'mauktenieb', '"Korhogo Fauna"', '"Korhogo Diary"', '"Insert Koin" Korhogo', 'FaunaTor Tor', '"Fauna Chess"', 'Photofauna', '"Tsimtsum Rec"', '"Mauk Tenieb" review', '"Mauk Tenieb" cosine.club', ...['dogXim', 'Auvergne', 'C7H5N3O6', "Ts'ui Pên", 'Croisière Noire', 'Grand Colonel', 'Hátra Lövés', 'Honey Buzzard', 'Chrême', 'Plague of Justinian', 'Cadaver Synod', 'Poisoned Well', 'Unkle Maukie', 'Maiden Call', 'Silent Pact', 'Naphta', 'Malika', 'Truce', 'Aube'].map(m => `"${m}" "Mauk Tenieb"`), 'illbient artists', 'illbient 2026', 'Tor in a web page', 'minitel emulator browser'];
+          T.forEach((t, i) => { for (const f of [1, 11, 21]) add(`bing-${i}-${f}`, `https://www.bing.com/search?format=rss&first=${f}&q=${q(t)}`); add(`ddg-${i}`, 'https://html.duckduckgo.com/html/?q=' + q(t)); });
+          const R = {};
+          for (const [n, u] of L) {
+            try { const r = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0 KorhogoReleve/1.0 (+https://github.com/MaukTenieb)' } }), t = await r.text(); B[n] = r.status; R[n] = { url: u, corps: t.slice(0, 9e5) }; } catch (e) { B[n] = String(e); }
+            await new Promise(k => setTimeout(k, 2500));
+          }
+          for (const g of ['mb', 'discogs', 'substack', 'apple', 'deezer', 'bing', 'ddg']) W(`releve/${g}.json`, JSON.stringify(Object.fromEntries(Object.entries(R).filter(([n]) => n.startsWith(g))), null, 1));
+          W('releve/termes.json', JSON.stringify(T)); W('releve/bilan.json', JSON.stringify(B, null, 1)); console.log(B);
+          E
+          node /tmp/r.mjs
+          node cli.mjs @mauktenieb > releve/youtube.json || true
+          git config user.name "Mauk Tenieb"; git config user.email "mauktenieb@gmail.com"
+          git add releve; git diff --cached --quiet || { git commit -qm "Relevé du $(date -u +%F)"; git pull -q --rebase; git push -q; }
