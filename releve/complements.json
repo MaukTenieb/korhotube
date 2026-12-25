@@ -1,0 +1,353 @@
+{
+ "jour": "2026-12-25",
+ "objet": "Compléments à pages.json, lus dans le navigateur le 25 décembre 2026",
+ "sputnikmusic": {
+  "corrige": "pages.json : la recherche « Mauk Tenieb » donne « rien », mais deux Masks ont leur fiche.",
+  "fiches": [
+   {
+    "artiste": "dogXim",
+    "page_artiste": "https://www.sputnikmusic.com/bands/dogXim/191219/",
+    "album": "ReggaetHarsh",
+    "date": "2025-06-01",
+    "genres": [
+     "industrial",
+     "idm",
+     "reggaeton"
+    ],
+    "titres": 8,
+    "notes": 0,
+    "adresse": "https://www.sputnikmusic.com/album-ratings/569028/dogXim-ReggaetHarsh/"
+   },
+   {
+    "artiste": "Auvergne",
+    "page_artiste": "https://www.sputnikmusic.com/bands/Auvergne/191220/",
+    "album": "Masques",
+    "date": "2025-02-01",
+    "genres": [
+     "hip-hop",
+     "experimental",
+     "idm"
+    ],
+    "titres": 8,
+    "notes": 0,
+    "adresse": "https://www.sputnikmusic.com/album-ratings/569029/Auvergne-Masques/"
+   }
+  ],
+  "a_verifier": "Pages lues avec la session du compte MaukTenieb ; visibilité hors connexion à vérifier."
+ },
+ "senscritique": {
+  "corrige": "pages.json cite quelques fiches ; le label Korhogo en compte 201.",
+  "label": "https://www.senscritique.com/contact/korhogo/11971970/collection",
+  "sorties_label_korhogo": 201,
+  "par_artiste": {
+   "Mauk Tenieb": 171,
+   "dogXim": 12,
+   "C7H5N3O6": 5,
+   "Auvergne": 3,
+   "Ts'ui Pên": 3,
+   "Honey Buzzard": 3,
+   "Honey Buzzard et Mauk Tenieb": 2,
+   "Croisière Noire": 1,
+   "Grand Colonel": 1
+  },
+  "par_annee": {
+   "2021": 8,
+   "2022": 33,
+   "2023": 95,
+   "2024": 44,
+   "2025": 16,
+   "2026": 5
+  },
+  "hors_label_korhogo": [
+   {
+    "titre": "Court Complexe - Live Mix 186",
+    "adresse": "https://www.senscritique.com/album/court_complexe_live_mix_186/139888822"
+   },
+   {
+    "titre": "Anthropobots Fuck You in the Bayou",
+    "adresse": "https://www.senscritique.com/album/anthropobots_fuck_you_in_the_bayou/139882417"
+   },
+   {
+    "titre": "Christianophilia v.2",
+    "label": "Tsimtsum Rec",
+    "adresse": "https://www.senscritique.com/contact/tsimtsum_rec/11972062"
+   }
+  ],
+  "comparaison_musicbrainz": "204 sorties sur 204 présentes",
+  "dates_differentes": [
+   {
+    "titre": "Marseille",
+    "senscritique": "2024-03-19",
+    "musicbrainz": "2024-03-13"
+   },
+   {
+    "titre": "La Croisière noire",
+    "senscritique": "2024-12-10",
+    "musicbrainz": "2024-11-22"
+   },
+   {
+    "titre": "Malika",
+    "senscritique": "2025-04-01",
+    "musicbrainz": "2025-02-01"
+   }
+  ],
+  "notes": "Marcabru, une note ; zéro note sur les 200 autres"
+ },
+ "radio": {
+  "emission": "The Lowdown, Mad Wasp Radio",
+  "episodes": [
+   {
+    "episode": "082",
+    "mise_en_ligne": "2021-05-02",
+    "adresse": "https://archive.org/details/madwaspradio.thelowdown.082",
+    "titres": "Esiön (en entier)"
+   },
+   {
+    "episode": "089",
+    "mise_en_ligne": "2021-06-18",
+    "adresse": "https://archive.org/details/madwasp.radio.thelowdown.089",
+    "titres": "Condotta, Condottiere"
+   },
+   {
+    "episode": "116",
+    "mise_en_ligne": "2021-12-26",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-116",
+    "titres": "MT Plane"
+   },
+   {
+    "episode": "117",
+    "mise_en_ligne": "2021-12-31",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-20kbpsrec-birthday.-117",
+    "titres": "Heef (intro)"
+   },
+   {
+    "episode": "123",
+    "mise_en_ligne": "2022-02-13",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-123",
+    "titres": "MT Plane"
+   },
+   {
+    "episode": "124",
+    "mise_en_ligne": "2022-02-20",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-124",
+    "titres": "Condotta, Condottiere"
+   },
+   {
+    "episode": "127",
+    "mise_en_ligne": "2022-03-13",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-127",
+    "titres": "Gemini Land ; Trois Mosquées-terre ; Vélik"
+   },
+   {
+    "episode": "130",
+    "mise_en_ligne": "2022-04-03",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-130",
+    "titres": "JeJe"
+   },
+   {
+    "episode": "137",
+    "mise_en_ligne": "2022-05-22",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-137",
+    "titres": "Afgha-Rhizome ; Lavorier est mort [LiveMix 59]"
+   },
+   {
+    "episode": "143",
+    "mise_en_ligne": "2022-07-02",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-143",
+    "titres": "iLLhop (tribute to JB) ; Jaune ; Rózsa"
+   },
+   {
+    "episode": "146",
+    "mise_en_ligne": "2022-07-25",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-146",
+    "titres": "Bosphore Bomba (EP)"
+   },
+   {
+    "episode": "150",
+    "mise_en_ligne": "2022-08-21",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-150",
+    "titres": "Ciger ; 05 ; Operating (Jeux d'eau) ; Six (Live Mix 87) ; La Gamine"
+   },
+   {
+    "episode": "153",
+    "mise_en_ligne": "2022-09-10",
+    "adresse": "https://archive.org/details/MadWaspRadio.thelowdown.153",
+    "titres": "Radical Extra (EP) ; Little"
+   },
+   {
+    "episode": "156",
+    "mise_en_ligne": "2022-09-30",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-156",
+    "titres": "MT Plane"
+   },
+   {
+    "episode": "169",
+    "mise_en_ligne": "2022-12-30",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-169",
+    "titres": "Many Pulsar$"
+   },
+   {
+    "episode": "172",
+    "mise_en_ligne": "2023-01-28",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-20y-20k.pt-2.173",
+    "titres": "Live Mix 47 [Clark Nova 2]"
+   },
+   {
+    "episode": "178",
+    "mise_en_ligne": "2023-03-05",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-178",
+    "titres": "Teknősök (Live Mix 91)"
+   },
+   {
+    "episode": "182",
+    "mise_en_ligne": "2023-03-31",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-182",
+    "titres": "Ritual Jazz In Interzone"
+   },
+   {
+    "episode": "184",
+    "mise_en_ligne": "2023-04-15",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-184",
+    "titres": "Afgha Rhizome"
+   },
+   {
+    "episode": "192",
+    "mise_en_ligne": "2023-06-09",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-192",
+    "titres": "Many Pulsar$"
+   },
+   {
+    "episode": "197",
+    "mise_en_ligne": "2023-07-14",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-197",
+    "titres": "Der Golem"
+   },
+   {
+    "episode": "201",
+    "mise_en_ligne": "2023-08-11",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-201",
+    "titres": "Legvörösebb Királynő - Live Mix 139"
+   },
+   {
+    "episode": "209",
+    "mise_en_ligne": "2023-10-06",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-209",
+    "titres": "iLLhop (tribute to JB) ; Jaune ; Szék És A Lámpa (Laura Palmer Take) ; Tribute To Miles Davis"
+   },
+   {
+    "episode": "216",
+    "mise_en_ligne": "2023-11-24",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-216",
+    "titres": "Szép Leona - Live Mix 155"
+   },
+   {
+    "episode": "217",
+    "mise_en_ligne": "2023-12-01",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-217",
+    "titres": "Toni Keserü"
+   },
+   {
+    "episode": "219",
+    "mise_en_ligne": "2023-12-15",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-219",
+    "titres": "Pénzem - Live Mix 161"
+   },
+   {
+    "episode": "228",
+    "mise_en_ligne": "2024-02-23",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-228",
+    "titres": "Tribute to GG Allin - Trouble is my business"
+   },
+   {
+    "episode": "233",
+    "mise_en_ligne": "2024-03-29",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-233",
+    "titres": "Poliorcétique (EP)"
+   },
+   {
+    "episode": "235",
+    "mise_en_ligne": "2024-04-13",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-235",
+    "titres": "Does The Soul Stand? (en entier)"
+   },
+   {
+    "episode": "250",
+    "mise_en_ligne": "2024-07-26",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-250",
+    "titres": "House-Katona (Live Mix 174)"
+   },
+   {
+    "episode": "252",
+    "mise_en_ligne": "2024-08-09",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-252",
+    "titres": "Lavorier est mort [LiveMix 59]"
+   },
+   {
+    "episode": "261",
+    "mise_en_ligne": "2024-11-09",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-261",
+    "titres": "MT Plane"
+   },
+   {
+    "episode": "265",
+    "mise_en_ligne": "2024-11-09",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-265",
+    "titres": "dogXim : Dogxa ; Klasskonflikt ; Baku Trilogy (EP)"
+   },
+   {
+    "episode": "268",
+    "mise_en_ligne": "2024-12-07",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-268",
+    "titres": "Afgha-Rhizome"
+   },
+   {
+    "episode": "289",
+    "mise_en_ligne": "2025-05-02",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-289",
+    "titres": "To The Tatars ; Jean Misère (Paris Commune of Interzone) ; Cortège d'Exaltation (Live Mix 187) ; Üveg ; Auvergne : Cartes, Industrial Ivory, Kumpo-Carcosa (liste partielle)"
+   },
+   {
+    "episode": "336",
+    "mise_en_ligne": "2026-03-27",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-336",
+    "titres": "MT Plane"
+   },
+   {
+    "episode": "356",
+    "mise_en_ligne": "2026-08-14",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-356",
+    "titres": "Lavorier est mort [LiveMix 59]"
+   },
+   {
+    "episode": "361",
+    "mise_en_ligne": "2026-09-20",
+    "adresse": "https://archive.org/details/mad-wasp-radio.thelowdown.-361",
+    "titres": "C7H5N3O6 : Naphta ; Violet ; Ts'ui Pên : Marxist South Yemen ; Honey Buzzard : Sleep, Te ; YorubaTemplar01 ; YorubaTemplar02"
+   }
+  ]
+ },
+ "netlabels": [
+  {
+   "nom": "Nowaki",
+   "reference": "nk224",
+   "titre": "Esiön",
+   "adresse": "https://archive.org/details/nowaki-discography"
+  }
+ ],
+ "mentions": [
+  {
+   "auteur": "Terminal 313",
+   "site": "Bluesky",
+   "date": "2025-05-21",
+   "sujet": "ReggaetHarsh (d'après l'adresse Bandcamp liée)",
+   "adresse": "https://bsky.app/profile/terminal313.bsky.social/post/3lpox4qc6wc2e"
+  },
+  {
+   "auteur": "Borealiscape",
+   "site": "Recent Music Heroes",
+   "date": "2021-07-31",
+   "sujet": "Esiön",
+   "adresse": "https://agier.blogspot.com/2021/07/mauk-tenieb-esion-2021.html"
+  }
+ ]
+}
