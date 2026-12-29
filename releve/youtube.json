@@ -5,15 +5,25 @@
     "handle": "@mauktenieb",
     "url": "https://www.youtube.com/channel/UCsYxJt19tb_ZLjVoTGgf5Mg"
   },
-  "count": 191,
-  "fetched": "2026-12-28T11:51:20.148Z",
+  "count": 192,
+  "fetched": "2026-12-29T11:18:34.417Z",
   "videos": [
+    {
+      "id": "5JJmTIjdm-o",
+      "title": "Poisoned Well - Ziggurat (Demo)",
+      "seconds": 2883,
+      "length": "48:03",
+      "info": "Mauk Tenieb • 18 views • 13 hours ago",
+      "url": "https://www.youtube.com/watch?v=5JJmTIjdm-o",
+      "thumb": "https://i.ytimg.com/vi/5JJmTIjdm-o/hqdefault.jpg",
+      "published": "2026-12-28T21:39:36+00:00"
+    },
     {
       "id": "dvAwnaTEo7k",
       "title": "Mauk Tenieb - O° (Live Mix 192)",
       "seconds": 396,
       "length": "6:36",
-      "info": "Mauk Tenieb • 43 views • 6 days ago",
+      "info": "Mauk Tenieb • 47 views • 7 days ago",
       "url": "https://www.youtube.com/watch?v=dvAwnaTEo7k",
       "thumb": "https://i.ytimg.com/vi/dvAwnaTEo7k/hqdefault.jpg",
       "published": "2026-12-22T04:51:24+00:00"
@@ -23,7 +33,7 @@
       "title": "Poisoned Well - Net & Korhokracy",
       "seconds": 298,
       "length": "4:58",
-      "info": "Mauk Tenieb • 63 views • 9 days ago",
+      "info": "Mauk Tenieb • 67 views • 10 days ago",
       "url": "https://www.youtube.com/watch?v=OyXxHclx4Gk",
       "thumb": "https://i.ytimg.com/vi/OyXxHclx4Gk/hqdefault.jpg",
       "published": "2026-12-18T19:40:10+00:00"
@@ -33,7 +43,7 @@
       "title": "Ts'ui Pên - Marxist South Yemen",
       "seconds": 467,
       "length": "7:47",
-      "info": "Mauk Tenieb • 73 views • 4 months ago",
+      "info": "Mauk Tenieb • 74 views • 4 months ago",
       "url": "https://www.youtube.com/watch?v=r-le2_wt3Tk",
       "thumb": "https://i.ytimg.com/vi/r-le2_wt3Tk/hqdefault.jpg",
       "published": "2026-08-10T11:25:40+00:00"
@@ -63,7 +73,7 @@
       "title": "Chrême - Te",
       "seconds": 716,
       "length": "11:56",
-      "info": "Mauk Tenieb • 47 views • 1 year ago",
+      "info": "Mauk Tenieb • 48 views • 1 year ago",
       "url": "https://www.youtube.com/watch?v=EXefKNKida0",
       "thumb": "https://i.ytimg.com/vi/EXefKNKida0/hqdefault.jpg",
       "published": "2025-12-18T21:59:40+00:00"
@@ -156,7 +166,7 @@
       "info": "Mauk Tenieb • 40 views • 1 year ago",
       "url": "https://www.youtube.com/watch?v=BEsnAi21EiQ",
       "thumb": "https://i.ytimg.com/vi/BEsnAi21EiQ/hqdefault.jpg",
-      "published": "2025-05-24T19:59:41+00:00"
+      "published": null
     },
     {
       "id": "uWIATiY28qc",
@@ -523,7 +533,7 @@
       "title": "Mauk Tenieb - Griffes",
       "seconds": 232,
       "length": "3:52",
-      "info": "Mauk Tenieb • 58 views • 2 years ago",
+      "info": "Mauk Tenieb • 59 views • 2 years ago",
       "url": "https://www.youtube.com/watch?v=7W4L3FNuQIY",
       "thumb": "https://i.ytimg.com/vi/7W4L3FNuQIY/hqdefault.jpg",
       "published": null
@@ -1893,7 +1903,7 @@
       "title": "Mauk Tenieb - Condotta Condottiere",
       "seconds": 495,
       "length": "8:15",
-      "info": "Mauk Tenieb • 95 views • 5 years ago",
+      "info": "Mauk Tenieb • 96 views • 5 years ago",
       "url": "https://www.youtube.com/watch?v=krZ274AtymA",
       "thumb": "https://i.ytimg.com/vi/krZ274AtymA/hqdefault.jpg",
       "published": null
