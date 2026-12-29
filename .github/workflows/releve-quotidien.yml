@@ -6,6 +6,7 @@ on:
     paths: [.github/workflows/releve-quotidien.yml]
 permissions:
   contents: write
+concurrency: {group: releve, cancel-in-progress: false}
 jobs:
   releve:
     runs-on: ubuntu-latest
