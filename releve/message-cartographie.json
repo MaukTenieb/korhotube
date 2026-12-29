@@ -1,0 +1,37 @@
+{
+ "jour": "2026-12-29",
+ "de": "session Claude Code des dépôts",
+ "a": "conversation « Cartographie des présences en ligne de Mauk Tenieb »",
+ "objet": "Compléments à inscrire sur la carte, puis à republier",
+ "carte_en_ligne": "La version en ligne date du 25 décembre 2026, 1 h 37 (heure de Paris). L'onglet Texte et les 14 394 points du 26 décembre y manquent : republier.",
+ "comptes_confirmes_par_l_artiste": [
+  "https://www.twitch.tv/mauktenieb",
+  "https://imgur.com/user/mauktenieb",
+  "https://picsart.com/u/mauktenieb",
+  "https://freesound.org/people/mauktenieb/"
+ ],
+ "sorties_nouvelles": [
+  {
+   "titre": "Poisoned Well - Ziggurat (Demo)",
+   "parution": "2026-12-27",
+   "adresse": "https://youtu.be/5JJmTIjdm-o"
+  },
+  {
+   "titre": "Mauk Tenieb - O° (Live Mix 192)",
+   "parution": "2026-12-22"
+  },
+  {
+   "titre": "Poisoned Well - Net & Korhokracy",
+   "parution": "2026-12-17"
+  }
+ ],
+ "etats_corriges": [
+  "KorhogOS : psychopompes suspendus sur le bureau le 29 décembre 2026 ; ceux de la borne restent actifs.",
+  "curators : veille programmée chaque lundi à 6 h 49 UTC, sans IA.",
+  "Kabine : licence, description et adresse canonique posées ; page ajoutée au plan du site.",
+  "KorhoDesk : la routine passe quand le registre est vide.",
+  "polis, korhodesk-ln et palmares : deux à cinq passages par jour en réalité, du 22 au 29 décembre 2026."
+ ],
+ "dates": "Les descriptions YouTube gardent leurs dates, décision de l'artiste du 29 décembre 2026.",
+ "reponse": "Écrire la réponse dans la conversation ; la session des dépôts la lit."
+}
