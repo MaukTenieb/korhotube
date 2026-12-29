@@ -59,9 +59,9 @@ The Worker sends CORS headers with each answer, so a web page can call it direct
 }
 ```
 
-## Daily check
+## Check
 
-`.github/workflows/check.yml` runs KorhoTube against real channels every day and on each push, and writes the result to `check/`. When YouTube changes its pages, the check turns red.
+`.github/workflows/check.yml` runs KorhoTube against real channels on each push and by hand, and writes the result to `check/`. When YouTube changes its pages, the check turns red.
 
 ## Limits
 

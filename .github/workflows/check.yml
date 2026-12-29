@@ -1,12 +1,10 @@
-# Runs KorhoTube against real channels every day and on each push, and records the result in check/
+# Runs KorhoTube against real channels on each push and by hand, and records the result in check/
 # (GitHub's runners reach YouTube; if YouTube changes its pages, this turns red).
 name: check
 on:
   push:
     branches: [main]
     paths-ignore: ['check/**']
-  schedule:
-    - cron: '41 5 * * *'
   workflow_dispatch:
 permissions:
   contents: write

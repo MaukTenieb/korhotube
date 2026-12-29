@@ -1,9 +1,7 @@
-# Relevé quotidien de Mauk Tenieb : MusicBrainz, journal Substack, chaîne YouTube. Réessaie ce qui refuse, garde ce qui est acquis.
+# Relevé de Mauk Tenieb, à la demande : MusicBrainz, journal Substack, chaîne YouTube. Réessaie ce qui refuse, garde ce qui est acquis.
 name: releve-quotidien
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 3 * * *'
   push:
     paths: [.github/workflows/releve-quotidien.yml]
 permissions:
